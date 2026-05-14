@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Trends in Application Development Project</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<style>
+  body { background-color: #f1f1f1; font-family: "Segoe UI", Arial, sans-serif; }
+  .subtitle-text { font-size: 11px; letter-spacing: 1px; }
+  .w3-card { box-shadow: 0 2px 5px 0 rgba(0,0,0,0.16), 0 2px 10px 0 rgba(0,0,0,0.12); }
+  footer { position: fixed; bottom: 0; width: 100%; }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header class="w3-container w3-center w3-padding-32">
+  <h2 class="w3-wide" style="font-weight: 500;">Trends in Application Development Project</h2>
+  <span class="subtitle-text">DATABASE <span class="w3-black w3-text-white w3-padding-small">& BACKEND BASICS</span></span>
+</header>
+
+<!-- Main Grid -->
+<div class="w3-row-padding w3-content" style="max-width:1200px; margin-bottom: 60px;">
+  
+  <!-- Left Column -->
+  <div class="w3-col m7 l7">
+    <div class="w3-card w3-white w3-margin-bottom">
+      <div class="w3-container w3-padding-16">
+        <h4><b>Title Page:</b></h4>
+        <p class="w3-text-grey w3-small">Description2024</p>
+        <p>Include the title of your project and the names of your team members</p>
+      </div>
+    </div>
+
+    <div class="w3-card w3-white w3-margin-bottom">
+      <div class="w3-container w3-padding-16">
+        <h4><b>Problem Statement</b></h4>
+        <p class="w3-text-grey w3-small">Description, 2024</p>
+        <p>Briefly describe the problem addressed by your project.</p>
+      </div>
+    </div>
+
+    <!-- Members Table Section -->
+    <div class="w3-card w3-white w3-margin-bottom">
+      <div class="w3-container w3-light-grey w3-padding">
+        <h4 style="margin: 0;"><b>Members Data (PostgreSQL)</b></h4>
+      </div>
+      <div class="w3-container">
+        <table class="w3-table w3-bordered w3-striped w3-hoverable w3-margin-top w3-margin-bottom">
+          <thead>
+            <tr class="w3-light-grey">
+              <th>Name</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for item in obj %}
+            <tr>
+              <td>{{ item.name }}</td>
+              <td>{{ item.description }}</td>
+            </tr>
+            {% empty %}
+            <tr>
+              <td colspan="2" class="w3-center w3-text-grey">No members found in the database.</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right Column -->
+  <div class="w3-col m5 l5">
+    <div class="w3-card w3-white w3-margin-bottom">
+      <div class="w3-container w3-light-grey w3-padding">
+        <h5 style="margin: 0;">Current Work & Next Step</h5>
+      </div>
+      <div class="w3-container w3-padding-16">
+        <p class="w3-small">Demonstrate the current progress of your project in the video presentation by showcasing its working features. Outline the subsequent actions required to complete your project, including revisions, new features, or other improvements.</p>
+      </div>
+    </div>
+
+    <div class="w3-card w3-white w3-margin-bottom">
+      <div class="w3-container w3-light-grey w3-padding">
+        <h5 style="margin: 0;">Features</h5>
+      </div>
+      <ul class="w3-ul w3-border-top">
+        <li class="w3-padding-16">
+          <span class="w3-text-grey w3-small">Feature1</span><br>Administrator Module
+        </li>
+        <li class="w3-padding-16">
+          <span class="w3-text-grey w3-small">Feature2</span><br>Faculty Module
+        </li>
+        <li class="w3-padding-16">
+          <span class="w3-text-grey w3-small">Feature3</span><br>Administrative Assistant Module
+        </li>
+        <li class="w3-padding-16">
+          <span class="w3-text-grey w3-small">Feature4</span><br>Staff Module
+        </li>
+      </ul>
+    </div>
+
+    <div class="w3-card w3-white w3-margin-bottom">
+      <div class="w3-container w3-light-grey w3-padding">
+        <h5 style="margin: 0;">Tags</h5>
+      </div>
+      <div class="w3-container w3-padding-16 w3-small">
+        <span class="w3-tag w3-black w3-margin-bottom">Tags</span>
+        <span class="w3-tag w3-light-grey w3-margin-bottom">Tag2</span>
+        <span class="w3-tag w3-light-grey w3-margin-bottom">Tag3</span>
+        <span class="w3-tag w3-light-grey w3-margin-bottom">Tag4</span>
+        <span class="w3-tag w3-light-grey w3-margin-bottom">Tag5</span>
+        <span class="w3-tag w3-light-grey w3-margin-bottom">Tag6</span>
+        <span class="w3-tag w3-light-grey w3-margin-bottom">Tag7</span>
+        <span class="w3-tag w3-light-grey w3-margin-bottom">Tag8</span>
+        <span class="w3-tag w3-light-grey w3-margin-bottom">Tag9</span>
+        <span class="w3-tag w3-light-grey w3-margin-bottom">Tag10</span>
+        <span class="w3-tag w3-light-grey w3-margin-bottom">Tag11</span>
+        <span class="w3-tag w3-light-grey w3-margin-bottom">Tag12</span>
+        <span class="w3-tag w3-light-grey w3-margin-bottom">Tag13</span>
+        <span class="w3-tag w3-light-grey w3-margin-bottom">Tag14</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Footer -->
+<footer class="w3-container w3-dark-grey w3-padding-16">
+  <p class="w3-left" style="margin: 0; font-size: 11px;">Copyright 2024 Ma. Theresa M. Aguilar</p>
+</footer>
+
+</body>
+</html>
